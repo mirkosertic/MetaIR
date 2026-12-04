@@ -112,11 +112,11 @@
 <text xml:space="preserve" text-anchor="middle" x="530" y="-378.32" font-family="Times,serif" font-size="14.00">#4 NumericCondition : LT Order : 3</text>
 </g>
 <!-- node2&#45;&gt;node4 -->
-<g id="edge9" class="edge">
+<g id="edge8" class="edge">
 <title>node2&#45;&gt;node4</title>
 <path fill="none" stroke="black" d="M618.38,-437.63C603.36,-428.52 584.76,-417.23 568.5,-407.36"/>
 <polygon fill="black" stroke="black" points="570.39,-404.42 560.03,-402.22 566.76,-410.4 570.39,-404.42"/>
-<text xml:space="preserve" text-anchor="middle" x="578.61" y="-398.94" font-family="Times,serif" font-size="14.00">*1</text>
+<text xml:space="preserve" text-anchor="middle" x="578.61" y="-398.94" font-family="Times,serif" font-size="14.00">*0</text>
 </g>
 <!-- node3&#45;&gt;node0 -->
 <g id="edge5" class="edge">
@@ -125,11 +125,11 @@
 <polygon fill="fuchsia" stroke="fuchsia" stroke-width="2" points="469.26,-507.51 479.72,-509.19 472.59,-501.35 469.26,-507.51"/>
 </g>
 <!-- node3&#45;&gt;node4 -->
-<g id="edge8" class="edge">
+<g id="edge9" class="edge">
 <title>node3&#45;&gt;node4</title>
 <path fill="none" stroke="black" d="M411.41,-437.63C432.41,-428.13 458.65,-416.27 481.1,-406.11"/>
 <polygon fill="black" stroke="black" points="482.4,-409.37 490.07,-402.06 479.51,-402.99 482.4,-409.37"/>
-<text xml:space="preserve" text-anchor="middle" x="478.41" y="-411.93" font-family="Times,serif" font-size="14.00">*0</text>
+<text xml:space="preserve" text-anchor="middle" x="478.41" y="-411.93" font-family="Times,serif" font-size="14.00">*1</text>
 </g>
 <!-- node4&#45;&gt;node0 -->
 <g id="edge7" class="edge">

@@ -7,13 +7,13 @@ digraph debugoutput {
  node2[label="#2 LookupSwitch Order : 2",shape=box, fillcolor=lightgrey, style=filled];
  node2 -> node1[dir="forward" color="fuchsia" penwidth="2"];
  node1 -> node2[labeldistance=2, color=red, fontcolor=red];
- node3[label="#3 case0 Order : 8",shape=box, fillcolor=lightgrey, style=filled];
+ node3[label="#3 case1 Order : 8",shape=box, fillcolor=lightgrey, style=filled];
  node3 -> node2[dir="forward" color="fuchsia" penwidth="2"];
  node2 -> node3[labeldistance=2, color=red, fontcolor=red];
  node4[label="#4 default Order : 6",shape=box, fillcolor=lightgrey, style=filled];
  node4 -> node2[dir="forward" color="fuchsia" penwidth="2"];
  node2 -> node4[labeldistance=2, color=red, fontcolor=red];
- node5[label="#5 case1 Order : 3",shape=box, fillcolor=lightgrey, style=filled];
+ node5[label="#5 case0 Order : 3",shape=box, fillcolor=lightgrey, style=filled];
  node5 -> node2[dir="forward" color="fuchsia" penwidth="2"];
  node2 -> node5[labeldistance=2, color=red, fontcolor=red];
  node6[label="#6 LabelNode Order : 9",shape=box, fillcolor=lightgrey, style=filled];
@@ -33,8 +33,8 @@ digraph debugoutput {
  node8 -> node10[labeldistance=2, color=red, fontcolor=red];
  node11[label="#11 Merge : Merge17 Order : 11",shape=box, fillcolor=lightgrey, style=filled];
  node11 -> node2[dir="forward" color="fuchsia" penwidth="2"];
- node9 -> node11[labeldistance=2, color=red, fontcolor=red];
  node10 -> node11[labeldistance=2, color=red, fontcolor=red];
+ node9 -> node11[labeldistance=2, color=red, fontcolor=red];
  node7 -> node11[labeldistance=2, color=red, fontcolor=red];
  node12[label="#12 ReturnValue : int Order : 12",shape=box, fillcolor=lightgrey, style=filled];
  node12 -> node11[dir="forward" color="fuchsia" penwidth="2"];
