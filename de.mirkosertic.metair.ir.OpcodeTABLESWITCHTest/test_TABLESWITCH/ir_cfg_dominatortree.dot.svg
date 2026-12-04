@@ -41,8 +41,8 @@
 <!-- node2 -->
 <g id="node3" class="node">
 <title>node2</title>
-<polygon fill="lightgrey" stroke="black" points="247.5,-182 96.5,-182 96.5,-146 247.5,-146 247.5,-182"/>
-<text xml:space="preserve" text-anchor="middle" x="172" y="-159.32" font-family="Times,serif" font-size="14.00">#2 case0 Order : 5</text>
+<polygon fill="lightgrey" stroke="black" points="252.38,-182 91.62,-182 91.62,-146 252.38,-146 252.38,-182"/>
+<text xml:space="preserve" text-anchor="middle" x="172" y="-159.32" font-family="Times,serif" font-size="14.00">#2 default Order : 5</text>
 </g>
 <!-- node1&#45;&gt;node2 -->
 <g id="edge4" class="edge">
@@ -53,8 +53,8 @@
 <!-- node3 -->
 <g id="node4" class="node">
 <title>node3</title>
-<polygon fill="lightgrey" stroke="black" points="433.38,-182 272.62,-182 272.62,-146 433.38,-146 433.38,-182"/>
-<text xml:space="preserve" text-anchor="middle" x="353" y="-159.32" font-family="Times,serif" font-size="14.00">#3 default Order : 2</text>
+<polygon fill="lightgrey" stroke="black" points="428.5,-182 277.5,-182 277.5,-146 428.5,-146 428.5,-182"/>
+<text xml:space="preserve" text-anchor="middle" x="353" y="-159.32" font-family="Times,serif" font-size="14.00">#3 case0 Order : 2</text>
 </g>
 <!-- node1&#45;&gt;node3 -->
 <g id="edge6" class="edge">
