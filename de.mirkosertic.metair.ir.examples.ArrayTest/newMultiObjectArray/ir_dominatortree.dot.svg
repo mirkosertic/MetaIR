@@ -85,7 +85,7 @@
 <g id="node5" class="node">
 <title>node4</title>
 <polygon fill="lightgreen" stroke="black" points="1101.66,-448.54 1101.66,-463.46 1033.84,-474 937.91,-474 870.09,-463.46 870.09,-448.54 937.91,-438 1033.84,-438 1101.66,-448.54"/>
-<text xml:space="preserve" text-anchor="middle" x="985.88" y="-451.32" font-family="Times,serif" font-size="14.00">#4 int 10 Order : 3</text>
+<text xml:space="preserve" text-anchor="middle" x="985.88" y="-451.32" font-family="Times,serif" font-size="14.00">#4 int 20 Order : 3</text>
 </g>
 <!-- node2&#45;&gt;node4 -->
 <g id="edge8" class="edge">
@@ -97,7 +97,7 @@
 <g id="node6" class="node">
 <title>node5</title>
 <polygon fill="lightgreen" stroke="black" points="851.66,-448.54 851.66,-463.46 783.84,-474 687.91,-474 620.09,-463.46 620.09,-448.54 687.91,-438 783.84,-438 851.66,-448.54"/>
-<text xml:space="preserve" text-anchor="middle" x="735.88" y="-451.32" font-family="Times,serif" font-size="14.00">#5 int 20 Order : 2</text>
+<text xml:space="preserve" text-anchor="middle" x="735.88" y="-451.32" font-family="Times,serif" font-size="14.00">#5 int 10 Order : 2</text>
 </g>
 <!-- node2&#45;&gt;node5 -->
 <g id="edge10" class="edge">
@@ -154,11 +154,11 @@
 <polygon fill="fuchsia" stroke="fuchsia" stroke-width="2" points="690.03,-506.75 680.78,-511.9 691.23,-513.64 690.03,-506.75"/>
 </g>
 <!-- node4&#45;&gt;node6 -->
-<g id="edge13" class="edge">
+<g id="edge12" class="edge">
 <title>node4&#45;&gt;node6</title>
 <path fill="none" stroke="black" d="M1014.01,-437.63C1028.76,-428.52 1047.05,-417.23 1063.03,-407.36"/>
 <polygon fill="black" stroke="black" points="1064.68,-410.46 1071.35,-402.23 1061,-404.51 1064.68,-410.46"/>
-<text xml:space="preserve" text-anchor="middle" x="1061.65" y="-413.47" font-family="Times,serif" font-size="14.00">*1</text>
+<text xml:space="preserve" text-anchor="middle" x="1061.65" y="-413.47" font-family="Times,serif" font-size="14.00">*0</text>
 </g>
 <!-- node5&#45;&gt;node2 -->
 <g id="edge9" class="edge">
@@ -167,11 +167,11 @@
 <polygon fill="fuchsia" stroke="fuchsia" stroke-width="2" points="637.4,-502.1 629.72,-509.39 640.27,-508.48 637.4,-502.1"/>
 </g>
 <!-- node5&#45;&gt;node6 -->
-<g id="edge12" class="edge">
+<g id="edge13" class="edge">
 <title>node5&#45;&gt;node6</title>
 <path fill="none" stroke="black" d="M807.12,-441.14C862,-430.47 938.59,-415.57 999.8,-403.66"/>
 <polygon fill="black" stroke="black" points="1000.41,-407.11 1009.56,-401.76 999.07,-400.24 1000.41,-407.11"/>
-<text xml:space="preserve" text-anchor="middle" x="994.86" y="-408.56" font-family="Times,serif" font-size="14.00">*0</text>
+<text xml:space="preserve" text-anchor="middle" x="994.86" y="-408.56" font-family="Times,serif" font-size="14.00">*1</text>
 </g>
 <!-- node6&#45;&gt;node0 -->
 <g id="edge11" class="edge">

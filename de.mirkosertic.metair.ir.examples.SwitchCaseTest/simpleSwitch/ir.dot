@@ -37,23 +37,23 @@ digraph {
  node10 -> node14[labeldistance=2, color=red, fontcolor=red];
  subgraph cluster_0 {
   color=lightgray;
-  node9;
-  node13;
+  node15;
+  node17;
  }
  subgraph cluster_1 {
-  color=lightgray;
-  node8;
-  node12;
- }
- subgraph cluster_2 {
   color=lightgray;
   node10;
   node16;
  }
+ subgraph cluster_2 {
+  color=lightgray;
+  node9;
+  node13;
+ }
  subgraph cluster_3 {
   color=lightgray;
-  node15;
-  node17;
+  node8;
+  node12;
  }
  subgraph cluster_000 {
   label = "Legend";

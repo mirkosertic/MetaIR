@@ -44,34 +44,41 @@
 <polygon fill="red" stroke="red" points="675.14,-777.78 671.64,-767.78 668.14,-777.78 675.14,-777.78"/>
 </g>
 <!-- node4 -->
-<g id="node3" class="node">
+<g id="node4" class="node">
 <title>node4</title>
 <polygon fill="lightgrey" stroke="black" points="568.89,-620 464.39,-620 464.39,-584 568.89,-584 568.89,-620"/>
 <text xml:space="preserve" text-anchor="middle" x="516.64" y="-597.33" font-family="Times,serif" font-size="14.00">#4 ClassInit</text>
 </g>
 <!-- node0&#45;&gt;node4 -->
-<g id="edge4" class="edge">
+<g id="edge5" class="edge">
 <title>node0&#45;&gt;node4</title>
 <path fill="none" stroke="green" d="M754.41,-804.44C756.5,-803.94 758.58,-803.46 760.64,-803 809.64,-792.14 951.5,-811.7 984.64,-774 1021.31,-732.27 1021.95,-690.16 984.64,-649 958.01,-619.63 702.38,-608.35 580.57,-604.61"/>
 <polygon fill="green" stroke="green" points="580.83,-601.12 570.73,-604.32 580.62,-608.11 580.83,-601.12"/>
 </g>
-<!-- node2&#45;&gt;node4 -->
-<g id="edge3" class="edge">
-<title>node2&#45;&gt;node4</title>
-<path fill="none" stroke="red" d="M612.4,-740.68C580.94,-734.07 544.56,-720.56 523.64,-693 510.52,-675.71 509.54,-650.8 511.41,-631.56"/>
-<polygon fill="red" stroke="red" points="514.88,-632.03 512.71,-621.66 507.94,-631.12 514.88,-632.03"/>
-</g>
 <!-- node3 -->
-<g id="node4" class="node">
+<g id="node3" class="node">
 <title>node3</title>
 <polygon fill="lightgreen" stroke="black" points="972.64,-667.54 972.64,-682.46 843.77,-693 661.51,-693 532.64,-682.46 532.64,-667.54 661.51,-657 843.77,-657 972.64,-667.54"/>
 <text xml:space="preserve" text-anchor="middle" x="752.64" y="-670.33" font-family="Times,serif" font-size="14.00">#3 Class FieldAccessTest$Destination</text>
 </g>
 <!-- node2&#45;&gt;node3 -->
-<g id="edge5" class="edge">
+<g id="edge2" class="edge">
 <title>node2&#45;&gt;node3</title>
 <path fill="none" stroke="black" stroke-dasharray="1,5" d="M691.25,-729.81C701.22,-721.07 713.53,-710.28 724.49,-700.67"/>
 <polygon fill="black" stroke="black" points="726.58,-703.5 731.79,-694.27 721.97,-698.23 726.58,-703.5"/>
+</g>
+<!-- node2&#45;&gt;node4 -->
+<g id="edge4" class="edge">
+<title>node2&#45;&gt;node4</title>
+<path fill="none" stroke="red" d="M612.4,-740.68C580.94,-734.07 544.56,-720.56 523.64,-693 510.52,-675.71 509.54,-650.8 511.41,-631.56"/>
+<polygon fill="red" stroke="red" points="514.88,-632.03 512.71,-621.66 507.94,-631.12 514.88,-632.03"/>
+</g>
+<!-- node3&#45;&gt;node4 -->
+<g id="edge3" class="edge">
+<title>node3&#45;&gt;node4</title>
+<path fill="none" stroke="black" d="M694.6,-656.54C659.85,-646.08 615.64,-632.78 579.98,-622.06"/>
+<polygon fill="black" stroke="black" points="581.24,-618.78 570.66,-619.25 579.23,-625.48 581.24,-618.78"/>
+<text xml:space="preserve" text-anchor="middle" x="589" y="-611.27" font-family="Times,serif" font-size="14.00">*0</text>
 </g>
 <!-- node6 -->
 <g id="node5" class="node">
@@ -103,13 +110,6 @@
 <title>node4&#45;&gt;node5</title>
 <path fill="none" stroke="green" d="M538.74,-583.81C547.6,-575.35 557.6,-564.98 565.98,-555.61"/>
 <polygon fill="green" stroke="green" points="568.53,-558.02 572.44,-548.17 563.24,-553.43 568.53,-558.02"/>
-</g>
-<!-- node3&#45;&gt;node4 -->
-<g id="edge2" class="edge">
-<title>node3&#45;&gt;node4</title>
-<path fill="none" stroke="black" d="M694.6,-656.54C659.85,-646.08 615.64,-632.78 579.98,-622.06"/>
-<polygon fill="black" stroke="black" points="581.24,-618.78 570.66,-619.25 579.23,-625.48 581.24,-618.78"/>
-<text xml:space="preserve" text-anchor="middle" x="589" y="-611.27" font-family="Times,serif" font-size="14.00">*0</text>
 </g>
 <!-- node8 -->
 <g id="node11" class="node">
