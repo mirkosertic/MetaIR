@@ -10,11 +10,11 @@
 <polygon fill="white" stroke="none" points="-4,4 -4,-587.3 1619,-587.3 1619,4 -4,4"/>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="none" stroke="lightgray" points="492,-357 492,-482 962,-482 962,-357 492,-357"/>
+<polygon fill="none" stroke="lightgray" points="8,-211 8,-336 528,-336 528,-211 8,-211"/>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>
-<polygon fill="none" stroke="lightgray" points="8,-211 8,-336 528,-336 528,-211 8,-211"/>
+<polygon fill="none" stroke="lightgray" points="492,-357 492,-482 962,-482 962,-357 492,-357"/>
 </g>
 <g id="clust3" class="cluster">
 <title>cluster_000</title>
@@ -31,29 +31,47 @@
 <polygon fill="none" stroke="black" points="538.75,-511 538.75,-540.25 747.25,-540.25 747.25,-511 538.75,-511"/>
 <text xml:space="preserve" text-anchor="start" x="544.75" y="-520.95" font-family="Times,serif" font-size="14.00">this : StaticFieldAccessTest</text>
 </g>
-<!-- node4 -->
-<g id="node2" class="node">
-<title>node4</title>
-<polygon fill="lightgrey" stroke="black" points="501.25,-328 396.75,-328 396.75,-292 501.25,-292 501.25,-328"/>
-<text xml:space="preserve" text-anchor="middle" x="449" y="-305.32" font-family="Times,serif" font-size="14.00">#4 ClassInit</text>
-</g>
-<!-- node0&#45;&gt;node4 -->
-<g id="edge2" class="edge">
-<title>node0&#45;&gt;node4</title>
-<path fill="none" stroke="green" d="M747.15,-512.18C749.11,-511.77 751.07,-511.38 753,-511 851.21,-491.77 1033.98,-511.44 966,-438 893.63,-359.81 574.74,-462.87 488,-401 467.97,-386.72 458.13,-359.9 453.35,-339.24"/>
-<polygon fill="green" stroke="green" points="456.84,-338.82 451.44,-329.7 449.98,-340.19 456.84,-338.82"/>
-</g>
 <!-- node2 -->
-<g id="node4" class="node">
+<g id="node2" class="node">
 <title>node2</title>
 <polygon fill="lightgrey" stroke="black" points="702,-474 584,-474 584,-438 702,-438 702,-474"/>
 <text xml:space="preserve" text-anchor="middle" x="643" y="-451.32" font-family="Times,serif" font-size="14.00">#2 LabelNode</text>
 </g>
 <!-- node0&#45;&gt;node2 -->
-<g id="edge4" class="edge">
+<g id="edge1" class="edge">
 <title>node0&#45;&gt;node2</title>
 <path fill="none" stroke="red" d="M643,-511.4C643,-503.14 643,-494.07 643,-485.75"/>
 <polygon fill="red" stroke="red" points="646.5,-485.78 643,-475.78 639.5,-485.78 646.5,-485.78"/>
+</g>
+<!-- node4 -->
+<g id="node3" class="node">
+<title>node4</title>
+<polygon fill="lightgrey" stroke="black" points="501.25,-328 396.75,-328 396.75,-292 501.25,-292 501.25,-328"/>
+<text xml:space="preserve" text-anchor="middle" x="449" y="-305.32" font-family="Times,serif" font-size="14.00">#4 ClassInit</text>
+</g>
+<!-- node0&#45;&gt;node4 -->
+<g id="edge3" class="edge">
+<title>node0&#45;&gt;node4</title>
+<path fill="none" stroke="green" d="M747.15,-512.18C749.11,-511.77 751.07,-511.38 753,-511 851.21,-491.77 1033.98,-511.44 966,-438 893.63,-359.81 574.74,-462.87 488,-401 467.97,-386.72 458.13,-359.9 453.35,-339.24"/>
+<polygon fill="green" stroke="green" points="456.84,-338.82 451.44,-329.7 449.98,-340.19 456.84,-338.82"/>
+</g>
+<!-- node2&#45;&gt;node4 -->
+<g id="edge4" class="edge">
+<title>node2&#45;&gt;node4</title>
+<path fill="none" stroke="red" d="M583.56,-445.27C552.87,-437.65 516.59,-424.26 491,-401 472.97,-384.62 462.05,-358.91 455.88,-339.15"/>
+<polygon fill="red" stroke="red" points="459.32,-338.43 453.2,-329.78 452.59,-340.36 459.32,-338.43"/>
+</g>
+<!-- node3 -->
+<g id="node4" class="node">
+<title>node3</title>
+<polygon fill="lightgreen" stroke="black" points="953.83,-375.54 953.83,-390.46 820.96,-401 633.04,-401 500.17,-390.46 500.17,-375.54 633.04,-365 820.96,-365 953.83,-375.54"/>
+<text xml:space="preserve" text-anchor="middle" x="727" y="-378.32" font-family="Times,serif" font-size="14.00">#3 Class StaticFieldAccessTest$Source</text>
+</g>
+<!-- node2&#45;&gt;node3 -->
+<g id="edge5" class="edge">
+<title>node2&#45;&gt;node3</title>
+<path fill="none" stroke="black" stroke-dasharray="1,5" d="M663.33,-437.81C673.68,-429.07 686.44,-418.28 697.81,-408.67"/>
+<polygon fill="black" stroke="black" points="700.03,-411.38 705.41,-402.25 695.51,-406.03 700.03,-411.38"/>
 </g>
 <!-- node5 -->
 <g id="node5" class="node">
@@ -91,14 +109,8 @@
 <path fill="none" stroke="red" d="M490.2,-291.51C505.23,-282.86 520.59,-270.83 529,-255 538.18,-237.73 535.5,-229.44 529,-211 526.54,-204.02 522.53,-197.32 518.03,-191.3"/>
 <polygon fill="red" stroke="red" points="520.75,-189.09 511.69,-183.61 515.35,-193.55 520.75,-189.09"/>
 </g>
-<!-- node3 -->
-<g id="node3" class="node">
-<title>node3</title>
-<polygon fill="lightgreen" stroke="black" points="953.83,-375.54 953.83,-390.46 820.96,-401 633.04,-401 500.17,-390.46 500.17,-375.54 633.04,-365 820.96,-365 953.83,-375.54"/>
-<text xml:space="preserve" text-anchor="middle" x="727" y="-378.32" font-family="Times,serif" font-size="14.00">#3 Class StaticFieldAccessTest$Source</text>
-</g>
 <!-- node3&#45;&gt;node4 -->
-<g id="edge1" class="edge">
+<g id="edge2" class="edge">
 <title>node3&#45;&gt;node4</title>
 <path fill="none" stroke="black" d="M643.9,-364.53C607.8,-356.52 565.13,-346.48 527,-336 522.16,-334.67 517.18,-333.23 512.18,-331.74"/>
 <polygon fill="black" stroke="black" points="513.3,-328.43 502.71,-328.86 511.26,-335.12 513.3,-328.43"/>
@@ -110,18 +122,6 @@
 <path fill="none" stroke="black" d="M735.47,-364.81C739.43,-356.79 744.23,-347.05 748.66,-338.07"/>
 <polygon fill="black" stroke="black" points="751.65,-339.9 752.94,-329.39 745.38,-336.81 751.65,-339.9"/>
 <text xml:space="preserve" text-anchor="middle" x="753.17" y="-343.35" font-family="Times,serif" font-size="14.00">*0</text>
-</g>
-<!-- node2&#45;&gt;node4 -->
-<g id="edge3" class="edge">
-<title>node2&#45;&gt;node4</title>
-<path fill="none" stroke="red" d="M583.56,-445.27C552.87,-437.65 516.59,-424.26 491,-401 472.97,-384.62 462.05,-358.91 455.88,-339.15"/>
-<polygon fill="red" stroke="red" points="459.32,-338.43 453.2,-329.78 452.59,-340.36 459.32,-338.43"/>
-</g>
-<!-- node2&#45;&gt;node3 -->
-<g id="edge5" class="edge">
-<title>node2&#45;&gt;node3</title>
-<path fill="none" stroke="black" stroke-dasharray="1,5" d="M663.33,-437.81C673.68,-429.07 686.44,-418.28 697.81,-408.67"/>
-<polygon fill="black" stroke="black" points="700.03,-411.38 705.41,-402.25 695.51,-406.03 700.03,-411.38"/>
 </g>
 <!-- node8 -->
 <g id="node6" class="node">

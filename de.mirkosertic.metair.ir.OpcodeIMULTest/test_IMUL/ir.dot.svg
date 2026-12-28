@@ -31,7 +31,7 @@
 <g id="node2" class="node">
 <title>node3</title>
 <polygon fill="lightgreen" stroke="black" points="129.57,-156.54 129.57,-171.46 96.43,-182 49.57,-182 16.43,-171.46 16.43,-156.54 49.57,-146 96.43,-146 129.57,-156.54"/>
-<text xml:space="preserve" text-anchor="middle" x="73" y="-159.32" font-family="Times,serif" font-size="14.00">#3 int 1</text>
+<text xml:space="preserve" text-anchor="middle" x="73" y="-159.32" font-family="Times,serif" font-size="14.00">#3 int 3</text>
 </g>
 <!-- node0&#45;&gt;node3 -->
 <g id="edge1" class="edge">
@@ -43,7 +43,7 @@
 <g id="node4" class="node">
 <title>node2</title>
 <polygon fill="lightgreen" stroke="black" points="260.57,-156.54 260.57,-171.46 227.43,-182 180.57,-182 147.43,-171.46 147.43,-156.54 180.57,-146 227.43,-146 260.57,-156.54"/>
-<text xml:space="preserve" text-anchor="middle" x="204" y="-159.32" font-family="Times,serif" font-size="14.00">#2 int 3</text>
+<text xml:space="preserve" text-anchor="middle" x="204" y="-159.32" font-family="Times,serif" font-size="14.00">#2 int 1</text>
 </g>
 <!-- node0&#45;&gt;node2 -->
 <g id="edge4" class="edge">
@@ -76,11 +76,11 @@
 <text xml:space="preserve" text-anchor="middle" x="183" y="-86.33" font-family="Times,serif" font-size="14.00">#4 Mul : int</text>
 </g>
 <!-- node3&#45;&gt;node4 -->
-<g id="edge2" class="edge">
+<g id="edge3" class="edge">
 <title>node3&#45;&gt;node4</title>
 <path fill="none" stroke="black" d="M98.79,-146.35C113.09,-137.12 131.11,-125.49 146.8,-115.36"/>
 <polygon fill="black" stroke="black" points="148.45,-118.47 154.95,-110.1 144.65,-112.59 148.45,-118.47"/>
-<text xml:space="preserve" text-anchor="middle" x="145.58" y="-121.54" font-family="Times,serif" font-size="14.00">*0</text>
+<text xml:space="preserve" text-anchor="middle" x="145.58" y="-121.54" font-family="Times,serif" font-size="14.00">*1</text>
 </g>
 <!-- node4&#45;&gt;node5 -->
 <g id="edge5" class="edge">
@@ -90,11 +90,11 @@
 <text xml:space="preserve" text-anchor="middle" x="222.17" y="-50.74" font-family="Times,serif" font-size="14.00">*0</text>
 </g>
 <!-- node2&#45;&gt;node4 -->
-<g id="edge3" class="edge">
+<g id="edge2" class="edge">
 <title>node2&#45;&gt;node4</title>
 <path fill="none" stroke="black" d="M198.92,-145.81C196.62,-138.05 193.85,-128.68 191.27,-119.95"/>
 <polygon fill="black" stroke="black" points="194.66,-119.08 188.47,-110.48 187.95,-121.06 194.66,-119.08"/>
-<text xml:space="preserve" text-anchor="middle" x="201.28" y="-119.34" font-family="Times,serif" font-size="14.00">*1</text>
+<text xml:space="preserve" text-anchor="middle" x="201.28" y="-119.34" font-family="Times,serif" font-size="14.00">*0</text>
 </g>
 <!-- c0 -->
 <!-- c1 -->

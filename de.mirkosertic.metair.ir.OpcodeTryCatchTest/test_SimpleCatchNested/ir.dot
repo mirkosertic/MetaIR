@@ -38,11 +38,11 @@ digraph {
  node19 -> node21[labeldistance=2, color=red, fontcolor=red];
  subgraph cluster_0 {
   color=lightgray;
-  node10;
+  node20;
  }
  subgraph cluster_1 {
   color=lightgray;
-  node20;
+  node10;
  }
  subgraph cluster_000 {
   label = "Legend";
